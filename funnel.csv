@@ -1,0 +1,5 @@
+step,name,users,pct_of_previous,pct_of_first
+1,view_item,61252,,100.0
+2,add_to_cart,12538,20.5,20.5
+3,begin_checkout,5034,40.1,8.2
+4,purchase,2856,56.7,4.7
